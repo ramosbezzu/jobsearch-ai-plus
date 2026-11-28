@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modelo de filtros do Gmail para o /diario. Importar em Gmail > Configuracoes > Filtros e enderecos bloqueados > Importar filtros. Estes dois filtros usam marcadores simples ('Alertas de vagas' e 'Contas e codigos'), fora da arvore de candidaturas e fora de gmail.labels (o /diario nao os usa), so para tirar ruido da caixa de entrada; troque os nomes como quiser. Os filtros so ADICIONAM marcador; a manutencao de cada thread e feita pelo /diario. Ajuste as listas de remetentes e frases ao seu caso. -->
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+<title>Mail Filters</title>
+<entry>
+<category term='filter'></category>
+<title>Alertas de vagas de portais</title>
+<content></content>
+<apps:property name='from' value='jobalert.indeed.com OR match.indeed.com OR avisovagas@catho.com.br OR sugestaovagas@catho.com.br OR marketing@catho.com.br OR noreply@glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR info@infojobs.com.br'/>
+<apps:property name='label' value="Alertas de vagas"/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Contas e codigos de verificação</title>
+<content></content>
+<apps:property name='hasTheWord' value='subject:({"código de verificação" "security code" "verification code" "redefinição de senha" "reset your password" "confirm your email" "confirmação de registro" "login code" "código de acesso"}) -{candidatura vaga application interview entrevista}'/>
+<apps:property name='label' value="Contas e codigos"/>
+</entry>
+</feed>

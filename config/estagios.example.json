@@ -1,0 +1,40 @@
+{
+  "_doc": "Copie para config/estagios.json (essa cópia é pessoal e fica fora do git) e edite. Config do /intern-apply e de scripts/estagios.py. 'cursos' espelha a formação EM ANDAMENTO do seu currículo (01-candidate-profile.md, seção Education); mudou o currículo, atualize aqui e redistribua os segmentos. Os cursos, instituições e datas abaixo são fictícios.",
+  "_cursos": "Chave = nome do curso como aparece no currículo. 'marcador_gmail' é o NOME do marcador do Gmail (nunca o id): as skills procuram o marcador por nome com list_labels e criam o que faltar com create_label.",
+  "cursos": {
+    "Ciência da Computação": {"instituicao": "Universidade Exemplo", "inicio": "2025-02", "conclusao": "2028-12", "marcador_gmail": "Estagios/Ciencia da Computacao"},
+    "Economia": {"instituicao": "Universidade Exemplo", "inicio": "2025-02", "conclusao": "2028-12", "marcador_gmail": "Estagios/Economia"}
+  },
+  "modos": ["remote", "hybrid"],
+  "dias": 21,
+  "_cidade": "Opcional. Cidade usada nas buscas de estágio híbrido (padrão: São Paulo). Em 'excluir_titulo_regex' você pode trocar a lista de áreas fora do seu foco que o script descarta; vazio usa o padrão embutido.",
+  "cidade": "São Paulo",
+  "excluir_titulo_regex": "",
+  "_segmentos": "Chave = nome do segmento (estagio-*). 'curso' liga o segmento a um curso acima; 'navegador' é a chave de um setor de config/plus.json cujo perfil de navegador será usado; 'cv' é o PDF anexado (pronto, fornecido por você: um cv_pdf de sectors ou um CV próprio de estágio, sem alteração pelos agentes); 'queries' são as buscas por portal; 'titulo' é uma regex (sem acento obrigatório, case-insensitive) que o título da vaga precisa casar para entrar no pool do segmento.",
+  "segmentos": {
+    "estagio-cc-dev": {
+      "curso": "Ciência da Computação", "foco": "desenvolvimento, QA, dados, BI, IA e automação", "navegador": "dev-ptbr",
+      "cv": "cv/champions/CV_Dev_PT.pdf",
+      "queries": ["estágio desenvolvimento", "estágio dados", "estágio inteligência artificial", "software intern"],
+      "titulo": "desenvolv|developer|software|full ?stack|front ?end|back ?end|programa[cç][aã]o|program\\w*dor|\\bqa\\b|quality assurance|testes|dados|data\\b|\\bbi\\b|business intelligence|intelig[eê]ncia artificial|\\bia\\b|\\bai\\b|machine learning|automa[cç][aã]o|engineering|analytics"
+    },
+    "estagio-cc-ti": {
+      "curso": "Ciência da Computação", "foco": "TI, suporte, infraestrutura, sistemas, produto digital, segurança e governança", "navegador": "suporte-ptbr",
+      "cv": "cv/champions/CV_Suporte_PT.pdf",
+      "queries": ["estágio tecnologia da informação", "estágio suporte técnico", "estágio produto", "estágio segurança da informação"],
+      "titulo": "\\bti\\b|\\bit\\b|tecnologia|technology|suporte|support|infra|sistemas|produto|product|seguran[cç]a da informa|cyber|governan[cç]a|implanta|\\bcloud\\b|redes|ux\\b|ui\\b|digital"
+    },
+    "estagio-eco-financas": {
+      "curso": "Economia", "foco": "finanças, controladoria, planejamento, análise econômica, compras e operações", "navegador": "dev-en",
+      "cv": "cv/champions/CV_Estagio_Financas_PT.pdf",
+      "queries": ["estágio financeiro", "estágio controladoria", "estágio planejamento", "estágio análise de dados"],
+      "titulo": "financ|finance|controladoria|contab|tesouraria|treasury|planejamento|economia|economic|analytics|pricing|cr[eé]dito|risco|compliance|auditoria|investiment|banking|opera[cç]|operations|compras|procurement"
+    },
+    "estagio-eco-negocios": {
+      "curso": "Economia", "foco": "marketing, comercial interno, customer success, RH e gestão de negócios", "navegador": "support-en",
+      "cv": "cv/champions/CV_Estagio_Negocios_PT.pdf",
+      "queries": ["estágio marketing", "estágio comercial", "estágio recursos humanos", "estágio customer success"],
+      "titulo": "marketing|growth|comercial|commercial|customer|cliente|recursos humanos|\\brh\\b|\\bhr\\b|pessoas|people|talent|neg[oó]cio|business|e-?commerce|vendas|sales|parceria|partner|conte[uú]do|comunica[cç]|branding"
+    }
+  }
+}

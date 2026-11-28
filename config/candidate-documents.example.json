@@ -1,0 +1,18 @@
+{
+  "_doc": "Copie para output/private/candidate-documents.json (essa pasta fica fora do git) e preencha. Esses dados só são usados para preencher formulários de candidatura, e só quando 'cpf_use_authorized' estiver preenchido (por exemplo 'autorizado em AAAA-MM-DD'); vazio significa NÃO autorizado. Nunca escreva esses números em tracker, notas, relatórios, emails ou em qualquer arquivo fora de output/private/. Os valores abaixo estão vazios de propósito: nenhum dado real, nem de exemplo, entra neste arquivo do repositório.",
+  "cpf": "",
+  "rg": "",
+  "birth_date": "",
+  "source": "informado pelo candidato",
+  "address": {
+    "line1": "",
+    "postal_code": "",
+    "city": "",
+    "state": "",
+    "country": "Brasil",
+    "confirmed_by_user": ""
+  },
+  "cpf_use_authorized": "",
+  "matricula": "",
+  "matricula_nota": ""
+}

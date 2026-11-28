@@ -1,0 +1,188 @@
+{
+  "_doc": "Copy this file to config/plus.json (that copy is gitignored) and edit it. Nothing about the candidate is hard-coded anywhere else: every preference lives here or in CLAUDE.md. Every key is optional: anything you leave out falls back to the defaults in scripts/plus_config.py, which are the generic values below. Paths are relative to the repo root. Comments live in keys that start with an underscore. The sample values describe a fictional candidate (Alex Example) looking for developer and application-support jobs in Brazil; replace them with your own.",
+
+  "candidate": {
+    "name": "Alex Example",
+    "first_name": "Alex",
+    "notify_email": "alex@example.com",
+    "phone": "+55 11 90000-0000",
+    "timezone": "America/Sao_Paulo",
+    "utc_offset_hours": -3,
+    "response_language": "pt-BR",
+    "_notify_email": "The only address the plus e-mails are ever sent to: yourself. Never a third party. The example address is refused by the scripts.",
+    "_response_language": "Language the skills and agents use to talk to you and to write reports (for example pt-BR or en). Applications follow the language of each posting."
+  },
+
+  "kinds": {
+    "_doc": "Job kinds. Each sector has a kind. A posting gets the FIRST kind whose title_regex matches its title; the kind with an empty title_regex is the fallback (keep exactly one). max_years is your honest experience limit for that kind: a posting asking for exactly that many years is FLAG, more is FAIL. label names the kind in the daily e-mail. Add kinds freely (for example data, design, marketing, sales).",
+    "suporte": {
+      "label": "Suporte, sistemas e implantacao",
+      "title_regex": "suporte|support|implanta|implementa|onboarding|sustenta|aplicac|\\berp\\b|\\bcx\\b|customer|solutions engineer|professional services|service desk|helpdesk|consultor",
+      "max_years": 4
+    },
+    "dev": {
+      "label": "Desenvolvimento",
+      "title_regex": "",
+      "max_years": 3
+    }
+  },
+
+  "languages": {
+    "_doc": "How a posting's language is guessed from its title and URL (the sector is chosen by kind + language). The FIRST language whose title_regex or url_hosts match wins; the one with both empty is the fallback (keep exactly one).",
+    "pt": {
+      "title_regex": "desenvolvedor|desenvolvedora|pessoa |analista|suporte|engenheir|implanta|j[uú]nior|pleno|sustenta|consultor|programador|\\bde\\b|\\bem\\b|[ãõçáéíóú]",
+      "url_hosts": ["gupy.io", "inhire.app", ".com.br", "solides", "quickin", "programathor", "kenoby", "vagas.com"]
+    },
+    "en": {
+      "title_regex": "",
+      "url_hosts": []
+    }
+  },
+
+  "sectors": {
+    "_doc": "One entry per battalion sector (one parallel agent). The key is the <seg> used by scripts/batalhao.py and the agent suffix. kind must be a key of kinds, language a key of languages. After adding, renaming or removing a sector run: python3 scripts/plus_config.py agents --write (it regenerates .claude/agents/batalhao-<seg>.md from docs/templates/batalhao-agent.md.tmpl).",
+    "dev-ptbr": {
+      "label": "Desenvolvimento, empresas no Brasil",
+      "kind": "dev",
+      "language": "pt",
+      "agent": "batalhao-dev-ptbr",
+      "cv_pdf": "cv/champions/CV_Dev_PT.pdf",
+      "cv_source": "cv/champions/CV_Dev_PT.tex",
+      "focus": "Desenvolvedor(a) nos niveis e stacks do seu perfil. Remoto no pais ou presencial/hibrido na sua regiao.",
+      "boards": "Gupy, InHire, Solides, sites proprios das empresas, LinkedIn"
+    },
+    "dev-en": {
+      "label": "Development in English, remote roles that reach your country",
+      "kind": "dev",
+      "language": "en",
+      "agent": "batalhao-dev-en",
+      "cv_pdf": "cv/champions/CV_Dev_EN.pdf",
+      "cv_source": "cv/champions/CV_Dev_EN.tex",
+      "focus": "Software engineer roles at the levels and stacks in your profile, remote and open to your country.",
+      "boards": "Greenhouse, Lever, Ashby, Workable, Freehire"
+    },
+    "suporte-ptbr": {
+      "label": "Suporte e implantacao, empresas no Brasil",
+      "kind": "suporte",
+      "language": "pt",
+      "agent": "batalhao-suporte-ptbr",
+      "cv_pdf": "cv/champions/CV_Suporte_PT.pdf",
+      "cv_source": "cv/champions/CV_Suporte_PT.tex",
+      "focus": "Suporte a sistemas e aplicacoes e implantacao, nos niveis do seu perfil.",
+      "boards": "Gupy, InHire, Solides, sites proprios das empresas, LinkedIn"
+    },
+    "support-en": {
+      "label": "Technical support and implementation in English",
+      "kind": "suporte",
+      "language": "en",
+      "agent": "batalhao-support-en",
+      "cv_pdf": "cv/champions/CV_Support_EN.pdf",
+      "cv_source": "cv/champions/CV_Support_EN.tex",
+      "focus": "Technical/application support and implementation roles at the levels in your profile, remote and open to your country.",
+      "boards": "Greenhouse, Lever, Ashby, Workable, Freehire, LinkedIn"
+    }
+  },
+
+  "ranking": {
+    "_doc": "Used by /apply-x4 (r <N>), scripts/apply_x4.py, the daily e-mail and the 'Ranking adjustments' section of 04-job-evaluation.md. Adjustments are added to the weighted score after the gates pass. Set an adjustment to 0 to switch it off.",
+    "min_score": 68,
+    "autonomous_min_score": 72,
+    "internship_min_score": 65,
+    "max_posting_age_days": 14,
+    "reminder_min_score": 80,
+    "reminder_urgent_min_score": 70,
+    "reminder_urgent_days": 5,
+    "_reminder": "scripts/lembrete_vagas.py (cron reminder): unfinished applications with score >= reminder_min_score, or with a deadline within reminder_urgent_days and score >= reminder_urgent_min_score.",
+    "adjustments": {
+      "level_match": 3,
+      "junior_bonus": 4,
+      "seniority_flag_penalty": -5,
+      "contract_foreign_currency": 3,
+      "salary_inside_target": 2,
+      "proximity_corridor": 8,
+      "fresh_posting_bonus": 2,
+      "stale_posting_days": 10,
+      "stale_posting_penalty": -5,
+      "many_applicants_threshold": 200,
+      "many_applicants_penalty": -2,
+      "aggregator_only_penalty": -3,
+      "missing_core_tool_penalty": -5,
+      "missing_core_tool_cap": -10,
+      "score_cap": 100
+    }
+  },
+
+  "gates": {
+    "_doc": "Deterministic floor used by scripts/gate_check.py and the pools. The LLM may downgrade a PASS but can only upgrade a FAIL/FLAG by quoting the posting text that contradicts it. Years limits live in kinds.<kind>.max_years.",
+    "completed_degree_required_is_fail": true,
+    "driving_requirement_is_fail": true,
+    "senior_titles_are_fail": true,
+    "senior_title_regex": "\\b(senior|sr\\.?|lead|staff|principal|tech lead|head|especialista senior|specialist iii|engineer iii|gerente|manager|coordenador)\\b",
+    "excluded_title_regex": "\\bn1\\b|nivel 1|tier 1|level 1 support|l1 support|call ?center|telemarketing|televendas|\\bsac\\b|atendente|operador de|help ?desk n1|vendas|sales representative|\\bsdr\\b|\\bbdr\\b",
+    "undeclared_languages_regex": "espanhol|alemao|frances|italiano|japones|mandarim|spanish|german|french|hebrew|polish",
+    "_senior_titles_are_fail": "true when you search below senior level: titles that match senior_title_regex fail the seniority gate and leave pools and monitors. Set false if you search at senior level.",
+    "_excluded_title_regex": "Titles you never want (matched in the title and the first lines of the posting). The sample excludes entry-level support, call center and sales: if one of those is your target, empty it or edit it.",
+    "_undeclared_languages_regex": "Languages a posting may require that you do NOT speak. Remove any language you speak."
+  },
+
+  "geography": {
+    "_doc": "Regexes are matched against accent-stripped, lower-cased text. The sample is Greater Sao Paulo: replace it with your own region.",
+    "onsite_regions_regex": "sao paulo|grande sao paulo|osasco|barueri|alphaville|santo andre|sao bernardo|sao caetano|guarulhos|carapicuiba|diadema|maua|mogi das cruzes|taboao da serra|cotia|embu|itapevi|jandira|suzano|aruja|remoto|remote|home office|anywhere",
+    "proximity_regex": "",
+    "_proximity_regex": "Optional commute corridor that earns ranking.adjustments.proximity_corridor (for example the towns along your train line). Empty disables the bonus.",
+    "remote_must_reach": "brazil",
+    "_remote_must_reach": "Your country (or region, such as eu). Remote roles locked to another country or region fail the location gate."
+  },
+
+  "portals": {
+    "blocked_domains": ["indeed.com", "catho.com.br"],
+    "pace_seconds": { "linkedin.com": 60, "gupy.io": 25, "gupy.com.br": 25, "default": 12 },
+    "linkedin_searches_per_agent": 4,
+    "ashby_boards": [],
+    "_blocked_domains": "Domains the agents never open (sites that blocked automated access). Unblocking an agent-made block: python3 scripts/batalhao.py desbloquear <domain>.",
+    "_ashby_boards": "Ashby board slugs (api.ashbyhq.com/posting-api/job-board/<slug>) read by scripts/search-live-ashby.py. Empty: the script uses the companies with ats=ashby in config/carreiras.json."
+  },
+
+  "language_search": {
+    "_doc": "Used by the linkedin-c1 agent: it looks for postings that ask for a language you master (declared in the Languages table of your profile). posting_terms are the words that count as 'the posting asks for it'; explicit_level_bonus only orders the agent's own list.",
+    "language": "ingles",
+    "posting_terms": ["ingles avancado", "ingles fluente", "fluencia em ingles", "bilingue", "english fluent", "fluent english", "advanced english", "C1", "C2"],
+    "explicit_level_bonus": 5
+  },
+
+  "gmail": {
+    "_doc": "Labels are looked up (or created) by name; no label ids are stored in the repo. Full label name = <prefix>/<name>.",
+    "label_prefix": "Candidaturas",
+    "internship_label_prefix": "Estagios",
+    "labels": {
+      "open": "Em aberto",
+      "action_required": "Em aberto/Exige sua acao",
+      "closed": "Encerradas",
+      "paused": "Pausadas",
+      "talent_pool": "Banco de talentos",
+      "quick_jobs": "Vagas rapidas",
+      "invitation_open": "Convite aberto",
+      "invitation_lost": "Convite perdido",
+      "underqualified": "Underqualified",
+      "stale": "Antigas sem retorno",
+      "daily_links": "LINKS DE VAGAS PARA SE CANDIDATAR",
+      "internship_links": "LINKS DE ESTÁGIOS PARA SE CANDIDATAR"
+    }
+  },
+
+  "email": {
+    "_doc": "Daily e-mail (/diario). One section per kind (kinds.<kind>.label), one for quick jobs, one per internship course.",
+    "quick_jobs_label": "Vagas rapidas"
+  },
+
+  "filters": {
+    "_doc": "Title filters of scripts/carreiras.py (company career pages). Empty include: the union of the kinds' title_regex plus generic developer words. Empty exclude: internships, apprentice, sales and the senior/excluded title rules of gates. To skip stacks you do not work with, add them here, for example \\.net|\\bphp\\b|golang.",
+    "carreiras_include_regex": "",
+    "carreiras_exclude_regex": ""
+  },
+
+  "monitor": {
+    "_doc": "Tracks of scripts/monitor_vagas.py (new postings without AI). Each track: tipo (a kind, estagio or rapida), titulo (title regex), excluir (optional title regex to drop), excluir_texto (optional regex on the posting text to drop), modos (optional list of accepted modes: remote, hybrid, onsite), freehire [[query, remote|hybrid|null, country|null]], gupy [[query, remote|hybrid]]. null: one generic track per kind plus internships.",
+    "trilhas": null
+  }
+}

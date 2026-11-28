@@ -1,0 +1,577 @@
+{
+ "atualizado": "2026-11-21",
+ "empresas": [
+  {
+   "nome": "TOTVS",
+   "tipo": "produto",
+   "ats": "totvs",
+   "slug": "vempratotvs",
+   "login": "sim"
+  },
+  {
+   "nome": "TOTVS Linx",
+   "tipo": "produto",
+   "ats": "totvs",
+   "slug": "carreiratotvslinx",
+   "login": "sim"
+  },
+  {
+   "nome": "TOTVS Techfin",
+   "tipo": "produto",
+   "ats": "totvs",
+   "slug": "vempratechfin",
+   "login": "sim"
+  },
+  {
+   "nome": "Deskfy",
+   "tipo": "produto",
+   "ats": "totvs",
+   "slug": "deskfyvagas",
+   "login": "sim"
+  },
+  {
+   "nome": "Insi",
+   "tipo": "consultoria",
+   "ats": "recrutai",
+   "slug": "insi",
+   "login": "captcha"
+  },
+  {
+   "nome": "Senior Sistemas / Mega",
+   "tipo": "produto",
+   "ats": "senior",
+   "login": "sim",
+   "tenants": [
+    "senior"
+   ],
+   "termos": [
+    "suporte",
+    "developer",
+    "desenvolvedor",
+    "analista",
+    "implantação"
+   ],
+   "paginas": 40
+  },
+  {
+   "nome": "Omie",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "carreirasomie",
+   "login": "sim"
+  },
+  {
+   "nome": "Alterdata",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "alterdata",
+   "login": "sim"
+  },
+  {
+   "nome": "Teknisa",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "teknisa",
+   "login": "sim"
+  },
+  {
+   "nome": "GestãoClick",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "gestaoclick",
+   "login": "sim"
+  },
+  {
+   "nome": "Nomus",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "nomus",
+   "login": "sim"
+  },
+  {
+   "nome": "Softplan / Sienge",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "softplan",
+   "login": "sim"
+  },
+  {
+   "nome": "Starian",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "starian",
+   "login": "sim"
+  },
+  {
+   "nome": "TecnoSpeed",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "grupotecnospeed",
+   "login": "sim"
+  },
+  {
+   "nome": "Asaas",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "asaas",
+   "login": "sim"
+  },
+  {
+   "nome": "Iugu",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "vempraiugu",
+   "login": "sim"
+  },
+  {
+   "nome": "Efí",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "sejaefi",
+   "login": "sim"
+  },
+  {
+   "nome": "Conta Simples",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "contasimples",
+   "login": "sim"
+  },
+  {
+   "nome": "Goomer",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "goomer",
+   "login": "sim"
+  },
+  {
+   "nome": "Saipos",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "saipos",
+   "login": "sim"
+  },
+  {
+   "nome": "Intelipost",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "intelipost",
+   "login": "sim"
+  },
+  {
+   "nome": "Zenvia",
+   "tipo": "produto",
+   "ats": "gupy",
+   "slug": "zenvia",
+   "login": "sim"
+  },
+  {
+   "nome": "Stefanini",
+   "tipo": "consultoria",
+   "ats": "gupy",
+   "slug": "stefanini",
+   "login": "sim"
+  },
+  {
+   "nome": "FCamara",
+   "tipo": "consultoria",
+   "ats": "gupy",
+   "slug": "fcamara",
+   "login": "sim"
+  },
+  {
+   "nome": "Compass UOL",
+   "tipo": "consultoria",
+   "ats": "gupy",
+   "slug": "compass",
+   "login": "sim"
+  },
+  {
+   "nome": "Olist / Tiny",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "olist",
+   "login": "não"
+  },
+  {
+   "nome": "Conta Azul",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "contaazul",
+   "login": "não"
+  },
+  {
+   "nome": "Nibo",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "nibo",
+   "login": "não"
+  },
+  {
+   "nome": "VHSYS",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "vhsys",
+   "login": "não"
+  },
+  {
+   "nome": "Qive (Arquivei)",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "qive",
+   "login": "não"
+  },
+  {
+   "nome": "Celcoin",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "celcoin",
+   "login": "não"
+  },
+  {
+   "nome": "Cora",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "cora",
+   "login": "não"
+  },
+  {
+   "nome": "Dock",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "dock",
+   "login": "não"
+  },
+  {
+   "nome": "Cardápio Web",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "cardapioweb",
+   "login": "não"
+  },
+  {
+   "nome": "Loggi",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "loggi",
+   "login": "não"
+  },
+  {
+   "nome": "LWSA (Locaweb)",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "lwsa",
+   "login": "não"
+  },
+  {
+   "nome": "BRQ",
+   "tipo": "consultoria",
+   "ats": "inhire",
+   "slug": "brq",
+   "login": "não"
+  },
+  {
+   "nome": "DB1",
+   "tipo": "consultoria",
+   "ats": "inhire",
+   "slug": "db1",
+   "login": "não"
+  },
+  {
+   "nome": "Programmers",
+   "tipo": "consultoria",
+   "ats": "inhire",
+   "slug": "programmers",
+   "login": "não"
+  },
+  {
+   "nome": "MJV Innovation",
+   "tipo": "consultoria",
+   "ats": "inhire",
+   "slug": "mjv",
+   "login": "não"
+  },
+  {
+   "nome": "Bling",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "lwsa",
+   "login": "não",
+   "pagina": "bling"
+  },
+  {
+   "nome": "Octadesk",
+   "tipo": "produto",
+   "ats": "inhire",
+   "slug": "lwsa",
+   "login": "não",
+   "pagina": "octadesk"
+  },
+  {
+   "nome": "Stone / Pagar.me",
+   "tipo": "produto",
+   "ats": "greenhouse",
+   "slug": "stone",
+   "login": "não"
+  },
+  {
+   "nome": "iFood",
+   "tipo": "produto",
+   "ats": "greenhouse",
+   "slug": "ifoodcarreiras",
+   "login": "não"
+  },
+  {
+   "nome": "Blip",
+   "tipo": "produto",
+   "ats": "greenhouse",
+   "slug": "blip-global",
+   "login": "não"
+  },
+  {
+   "nome": "RD Station",
+   "tipo": "produto",
+   "ats": "greenhouse",
+   "slug": "rdstation",
+   "login": "não"
+  },
+  {
+   "nome": "Zup",
+   "tipo": "consultoria",
+   "ats": "greenhouse",
+   "slug": "zupinnovation",
+   "login": "não"
+  },
+  {
+   "nome": "CI&T",
+   "tipo": "consultoria",
+   "ats": "lever",
+   "slug": "ciandt",
+   "login": "não",
+   "pais": "Bra"
+  },
+  {
+   "nome": "Migrate",
+   "tipo": "produto",
+   "ats": "solides",
+   "slug": "vemsermigrater",
+   "login": "sim"
+  },
+  {
+   "nome": "Anota AI",
+   "tipo": "produto",
+   "ats": "solides",
+   "slug": "anotaai",
+   "login": "sim"
+  },
+  {
+   "nome": "Movidesk",
+   "tipo": "produto",
+   "ats": "solides",
+   "slug": "movidesk",
+   "login": "sim"
+  },
+  {
+   "nome": "WK Sistemas",
+   "tipo": "produto",
+   "ats": "quickin",
+   "slug": "wksistemas",
+   "login": "?",
+   "account_id": "6039162763697d00130809fa"
+  },
+  {
+   "nome": "NDD",
+   "tipo": "produto",
+   "ats": "quickin",
+   "slug": "nddtech",
+   "login": "?",
+   "account_id": "62f24d2b125cfe00137582b6"
+  },
+  {
+   "nome": "Capgemini",
+   "tipo": "consultoria",
+   "ats": "capgemini",
+   "login": "?"
+  },
+  {
+   "nome": "GitHub backend-br/vagas",
+   "tipo": "agregador",
+   "ats": "github",
+   "slug": "backend-br/vagas",
+   "login": "não"
+  },
+  {
+   "nome": "GitHub frontendbr/vagas",
+   "tipo": "agregador",
+   "ats": "github",
+   "slug": "frontendbr/vagas",
+   "login": "não"
+  },
+  {
+   "nome": "Remotar",
+   "tipo": "agregador",
+   "ats": "remotar",
+   "login": "não",
+   "termos": [
+    "node",
+    "react",
+    "typescript",
+    "suporte"
+   ]
+  },
+  {
+   "nome": "Sankhya",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://www.sankhya.com.br/sobre-a-sankhya/trabalhe-conosco/",
+   "obs": "site próprio, sem ATS conhecido"
+  },
+  {
+   "nome": "Benner",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://ats.abler.com.br/jobs/benner",
+   "obs": "Abler, só HTML"
+  },
+  {
+   "nome": "Thomson Reuters / Domínio",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site",
+   "obs": "Workday, exige conta"
+  },
+  {
+   "nome": "Fortes",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://fortestecnologia.com.br/trabalhe-conosco/",
+   "obs": "candidatura por email (ver pagina de carreira)"
+  },
+  {
+   "nome": "Bluesoft",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://carreirasblue.rhgestor.com.br",
+   "obs": "RHGestor, só HTML"
+  },
+  {
+   "nome": "Tron",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://tron.com.br/carreiras/",
+   "obs": "candidatura por email (ver pagina de carreira)"
+  },
+  {
+   "nome": "Sispro",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://sispro.com.br/trabalhe-conosco/",
+   "obs": "formulário próprio"
+  },
+  {
+   "nome": "Datamace",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://datamace.com.br",
+   "obs": "candidatura por email (ver pagina de carreira)"
+  },
+  {
+   "nome": "Zanthus",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://zanthus.com.br/trabalhe-conosco/",
+   "obs": "site próprio, sem login"
+  },
+  {
+   "nome": "Visual Mix",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://visualmix.com.br/trabalhe-conosco",
+   "obs": "formulário próprio"
+  },
+  {
+   "nome": "Synchro",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://site.vagas.com.br/synchro",
+   "obs": "Vagas.com, exige conta"
+  },
+  {
+   "nome": "Sovos / Taxweb",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://sovos.com/careers/current-openings-south-america/",
+   "obs": "Hirebridge"
+  },
+  {
+   "nome": "Avalara / Oobj",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://app.careerpuck.com/job-board/avalara",
+   "obs": "CareerPuck"
+  },
+  {
+   "nome": "PagBank",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://pagseguro.gupy.io",
+   "obs": "Gupy; muitas vagas, buscar pelo portal Gupy"
+  },
+  {
+   "nome": "Pismo",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa",
+   "obs": "Workday da Visa"
+  },
+  {
+   "nome": "Woovi / OpenPix",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://woovi.com/carreiras/",
+   "obs": "Google Forms"
+  },
+  {
+   "nome": "Pipefy",
+   "tipo": "produto",
+   "ats": "manual",
+   "url": "https://www.pipefy.com/pt-br/carreiras/",
+   "obs": "formulário próprio no Pipefy"
+  },
+  {
+   "nome": "NTT Data",
+   "tipo": "consultoria",
+   "ats": "manual",
+   "url": "https://careers.emeal.nttdata.com/s/jobs?language=pt_BR&pcountry=Brasil",
+   "obs": "portal próprio"
+  },
+  {
+   "nome": "Act Digital",
+   "tipo": "consultoria",
+   "ats": "manual",
+   "url": "https://actdigital.com/pt/junte-se-a-nos/",
+   "obs": "formulário próprio"
+  },
+  {
+   "nome": "GFT",
+   "tipo": "consultoria",
+   "ats": "manual",
+   "url": "https://jobs.gft.com",
+   "obs": "SuccessFactors, exige conta"
+  },
+  {
+   "nome": "ilegra",
+   "tipo": "consultoria",
+   "ats": "manual",
+   "url": "https://vagas.ilegra.com",
+   "obs": "site próprio"
+  },
+  {
+   "nome": "Foursys",
+   "tipo": "consultoria",
+   "ats": "manual",
+   "url": "https://foursys.com.br/carreiras",
+   "obs": "só LinkedIn"
+  }
+ ]
+}

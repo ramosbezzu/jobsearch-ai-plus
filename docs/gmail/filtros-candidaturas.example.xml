@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modelo de filtros do Gmail para o /diario. Importar em Gmail > Configuracoes > Filtros e enderecos bloqueados > Importar filtros. Os nomes de marcador abaixo sao EXEMPLOS com os valores padrao de config/plus.example.json: nome completo = <gmail.label_prefix>/<gmail.labels.CHAVE>, com o prefixo padrao 'Candidaturas' e as chaves quick_jobs ('Vagas rapidas'), closed ('Encerradas'), paused ('Pausadas'), talent_pool ('Banco de talentos') e open ('Em aberto'). Eles PRECISAM bater com gmail.label_prefix e gmail.labels do seu config/plus.json, porque o /diario procura os marcadores pelo nome: se voce mudou o prefixo ou algum nome, troque aqui antes de importar. Os filtros so ADICIONAM marcador; a manutencao de cada thread e feita pelo /diario. Ajuste as listas de remetentes e frases ao seu caso. -->
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+<title>Mail Filters</title>
+<entry>
+<category term='filter'></category>
+<title>Vagas rapidas: remetente de agencia de recrutamento (exemplo, troque pelo dominio real)</title>
+<content></content>
+<apps:property name='hasTheWord' value="from:(agencia-exemplo.com.br)"/>
+<apps:property name='label' value="Candidaturas/Vagas rapidas"/>
+<apps:property name='shouldNeverSpam' value='true'/>
+<apps:property name='sizeOperator' value='s_sl'/>
+<apps:property name='sizeUnit' value='s_smb'/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Mail Filter</title>
+<content></content>
+<apps:property name='hasTheWord' value='{"não seguiremos" "seguir com outros" "seguir com outro" "outros candidatos" "outro candidato" "outros perfis" "vaga preenchida" "vaga foi preenchida" "vaga finalizada" "vaga foi finalizada" "processo encerrado" "processo foi encerrado" "não daremos continuidade" "não foi selecionado" "não foi selecionada" "não avançaremos" "foi cancelada" "position has been filled" "not moving forward" "move forward with other" "decided not to move forward" "other candidates" "not been selected" "will not be moving"} {vaga candidatura "processo seletivo" application position role} -from:(jobalert.indeed.com OR match.indeed.com OR glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR marketing@catho.com.br)'/>
+<apps:property name='label' value="Candidaturas/Encerradas"/>
+<apps:property name='shouldNeverSpam' value='true'/>
+<apps:property name='sizeOperator' value='s_sl'/>
+<apps:property name='sizeUnit' value='s_smb'/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Mail Filter</title>
+<content></content>
+<apps:property name='hasTheWord' value='{congelada congelado congelamento "processo pausado" "vaga pausada" "vaga suspensa" "processo suspenso" "on hold" paused} {vaga candidatura "processo seletivo" application position role} -from:(jobalert.indeed.com OR match.indeed.com OR glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR marketing@catho.com.br) -{"não seguiremos" "seguir com outros" "seguir com outro" "outros candidatos" "outro candidato" "outros perfis" "vaga preenchida" "vaga foi preenchida" "vaga finalizada" "vaga foi finalizada" "processo encerrado" "processo foi encerrado" "não daremos continuidade" "não foi selecionado" "não foi selecionada" "não avançaremos" "foi cancelada" "position has been filled" "not moving forward" "move forward with other" "decided not to move forward" "other candidates" "not been selected" "will not be moving"}'/>
+<apps:property name='label' value="Candidaturas/Pausadas"/>
+<apps:property name='shouldNeverSpam' value='true'/>
+<apps:property name='sizeOperator' value='s_sl'/>
+<apps:property name='sizeUnit' value='s_smb'/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Mail Filter</title>
+<content></content>
+<apps:property name='hasTheWord' value='{"banco de talentos" "talent pool" "talent community" "banco de currículos"} -from:(jobalert.indeed.com OR match.indeed.com OR glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR marketing@catho.com.br) -{"não seguiremos" "seguir com outros" "seguir com outro" "outros candidatos" "outro candidato" "outros perfis" "vaga preenchida" "vaga foi preenchida" "vaga finalizada" "vaga foi finalizada" "processo encerrado" "processo foi encerrado" "não daremos continuidade" "não foi selecionado" "não foi selecionada" "não avançaremos" "foi cancelada" "position has been filled" "not moving forward" "move forward with other" "decided not to move forward" "other candidates" "not been selected" "will not be moving"} -{"recebemos sua candidatura" "recebemos a sua candidatura" "candidatura enviada" "candidatura foi enviada" "candidatura recebida" "inscrição confirmada" "confirmação de inscrição" "confirmação de candidatura" "application received" "received your application" "thank you for applying" "thanks for applying" "obrigado por se candidatar" "obrigada por se candidatar" "próxima etapa" "next steps" entrevista interview "teste técnico" "desafio técnico" assessment}'/>
+<apps:property name='label' value="Candidaturas/Banco de talentos"/>
+<apps:property name='shouldNeverSpam' value='true'/>
+<apps:property name='sizeOperator' value='s_sl'/>
+<apps:property name='sizeUnit' value='s_smb'/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Mail Filter</title>
+<content></content>
+<apps:property name='hasTheWord' value='{"recebemos sua candidatura" "recebemos a sua candidatura" "candidatura enviada" "candidatura foi enviada" "candidatura recebida" "inscrição confirmada" "confirmação de inscrição" "confirmação de candidatura" "application received" "received your application" "thank you for applying" "thanks for applying" "obrigado por se candidatar" "obrigada por se candidatar" "próxima etapa" "next steps" entrevista interview "teste técnico" "desafio técnico" assessment} {vaga candidatura "processo seletivo" application position role} -from:(jobalert.indeed.com OR match.indeed.com OR glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR marketing@catho.com.br) -{"não seguiremos" "seguir com outros" "seguir com outro" "outros candidatos" "outro candidato" "outros perfis" "vaga preenchida" "vaga foi preenchida" "vaga finalizada" "vaga foi finalizada" "processo encerrado" "processo foi encerrado" "não daremos continuidade" "não foi selecionado" "não foi selecionada" "não avançaremos" "foi cancelada" "position has been filled" "not moving forward" "move forward with other" "decided not to move forward" "other candidates" "not been selected" "will not be moving"} -{congelada congelado congelamento "processo pausado" "vaga pausada" "vaga suspensa" "processo suspenso" "on hold" paused}'/>
+<apps:property name='label' value="Candidaturas/Em aberto"/>
+<apps:property name='shouldNeverSpam' value='true'/>
+<apps:property name='sizeOperator' value='s_sl'/>
+<apps:property name='sizeUnit' value='s_smb'/>
+</entry>
+</feed>

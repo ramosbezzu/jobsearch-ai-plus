@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Modelo de filtros do Gmail para o /diario. Importar em Gmail > Configuracoes > Filtros e enderecos bloqueados > Importar filtros. Os nomes de marcador abaixo sao EXEMPLOS com os valores padrao de config/plus.example.json: nome completo = <gmail.label_prefix>/<gmail.labels.CHAVE>, com o prefixo padrao 'Candidaturas' e as chaves invitation_open ('Convite aberto'). Eles PRECISAM bater com gmail.label_prefix e gmail.labels do seu config/plus.json, porque o /diario procura os marcadores pelo nome: se voce mudou o prefixo ou algum nome, troque aqui antes de importar. Os filtros so ADICIONAM marcador; a manutencao de cada thread e feita pelo /diario. Ajuste as listas de remetentes e frases ao seu caso. -->
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+<title>Mail Filters</title>
+<entry>
+<category term='filter'></category>
+<title>Convite aberto: plataformas de teste e entrevista</title>
+<content></content>
+<apps:property name='from' value='mindsight.com.br OR digai.ai OR mailer-digai.com OR sparkhire.com OR hackerrankforwork.com OR codility.com OR testgorilla.com OR coderbyte.com OR codesignal.com OR hirevue.com OR calendly.com'/>
+<apps:property name='hasTheWord' value='-{"seja bem-vindo" "bem-vindo(a)" "sua candidatura para" "recebemos sua candidatura"}'/>
+<apps:property name='label' value="Candidaturas/Convite aberto"/>
+<apps:property name='shouldStar' value='true'/>
+<apps:property name='shouldAlwaysMarkAsImportant' value='true'/>
+<apps:property name='shouldNeverSpam' value='true'/>
+</entry>
+<entry>
+<category term='filter'></category>
+<title>Convite aberto: frases de convite em qualquer ATS</title>
+<content></content>
+<apps:property name='hasTheWord' value='{"etapa desbloqueada" "nova etapa do processo" "falta um passo" "falta a entrevista" "convite para entrevista" "convidamos você" "convidá-lo" "gostaríamos de agendar" "agendar uma conversa" "agendar uma entrevista" "escolha um horário" "escolha o melhor horário" "teste técnico" "desafio técnico" "case técnico" "teste comportamental" "testes comportamentais" "questionários de mapeamento" "realizar questionário" "entrevista em vídeo" "gravar um vídeo" "interview invitation" "invite you to" "schedule an interview" "schedule a call" "introduction call" "next steps" "assessment invitation" "take-home" "coding challenge" "record a video" "your test is"} {vaga candidatura "processo seletivo" entrevista application position role interview} -from:(jobalert.indeed.com OR match.indeed.com OR glassdoor.com OR jobalerts-noreply@linkedin.com OR jobs-listings@linkedin.com OR marketing@catho.com.br) -{"não seguiremos" "seguir com outros" "outros candidatos" "vaga preenchida" "processo encerrado" "não daremos continuidade" "not moving forward" "other candidates" "candidatura finalizada" "inscrição recebida"}'/>
+<apps:property name='label' value="Candidaturas/Convite aberto"/>
+<apps:property name='shouldStar' value='true'/>
+<apps:property name='shouldAlwaysMarkAsImportant' value='true'/>
+<apps:property name='shouldNeverSpam' value='true'/>
+</entry>
+</feed>
