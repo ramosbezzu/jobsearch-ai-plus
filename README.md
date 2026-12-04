@@ -12,7 +12,22 @@ This project is built on [MadsLorentzen/ai-job-search](https://github.com/MadsLo
 
 > This is an independent open-source project, not affiliated with, endorsed by or maintained by Anthropic. It runs on [Claude Code](https://claude.com/claude-code).
 
-**Contents:** [What you get](#what-you-get) · [Requirements](#requirements) · [Quick start](#quick-start) · [1. Configure MCP](#1-configure-mcp) · [2. Configure accounts](#2-configure-accounts) · [3. Configure the profile](#3-configure-the-profile) · [4. Configure the ranking](#4-configure-the-ranking) · [Daily use](#daily-use) · [Safety and privacy](#safety-and-privacy) · [Troubleshooting](#troubleshooting) · [Glossary](#glossary) · [Repo map](#repo-map) · [Credits](#credits-and-license)
+**Contents:** [Real case](#it-works-a-real-case) · [What you get](#what-you-get) · [Requirements](#requirements) · [Quick start](#quick-start) · [1. Configure MCP](#1-configure-mcp) · [2. Configure accounts](#2-configure-accounts) · [3. Configure the profile](#3-configure-the-profile) · [4. Configure the ranking](#4-configure-the-ranking) · [Daily use](#daily-use) · [Safety and privacy](#safety-and-privacy) · [Troubleshooting](#troubleshooting) · [Glossary](#glossary) · [Repo map](#repo-map) · [Credits](#credits-and-license)
+
+## It works: a real case
+
+This repo came out of a real job search, run with the repo itself, and it ended in a **job offer**. Numbers from the author's tracker (July to December 2026; almost every application went out in October and November, after the battalion was in place), computed with `scripts/funil.py`:
+
+| Funnel stage | Result |
+|---|---|
+| Applications sent | **273** |
+| Any response (test, interview, contact or rejection) | **77 (28%)** |
+| Invitations to a next step (test, video or interview) | **35 (13%)** |
+| Offer | **1: L2 application support analyst** |
+
+How the offer happened: the `batalhao-suporte-ptbr` agent found the job on a Gupy careers page three days after it was posted, scored it 86, ran the gates, attached the champion support CV, researched the salary expectation, filled the form and stopped only at the questions that needed a human answer. The candidate confirmed and sent it. `/diario` picked up the HR interview invitation from Gmail and the invitation alarm kept it at the top of the list. From application to offer: **11 days**.
+
+What the funnel taught us: the search was never the bottleneck, the end of the funnel was. 6 invitations were lost for lack of a timely reply, which is why `/diario` opens with pending invitations before any new application. Your results depend on your profile and your market, but volume with quality and daily follow-up are what this repo automates.
 
 ## What you get
 

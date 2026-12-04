@@ -12,7 +12,22 @@ O projeto é construído sobre o [MadsLorentzen/ai-job-search](https://github.co
 
 > Este é um projeto open source independente, sem vínculo, apoio ou manutenção da Anthropic. Ele roda no [Claude Code](https://claude.com/claude-code).
 
-**Índice:** [O que você ganha](#o-que-você-ganha) · [Requisitos](#requisitos) · [Começo rápido](#começo-rápido) · [1. Configurar MCP](#1-configurar-mcp) · [2. Configurar contas](#2-configurar-contas) · [3. Configurar o perfil](#3-configurar-o-perfil) · [4. Configurar o ranking](#4-configurar-o-ranking) · [Uso diário](#uso-diário) · [Segurança e privacidade](#segurança-e-privacidade) · [Problemas comuns](#problemas-comuns) · [Glossário](#glossário) · [Mapa do repo](#mapa-do-repo) · [Créditos](#créditos-e-licença)
+**Índice:** [Caso real](#funciona-um-caso-real) · [O que você ganha](#o-que-você-ganha) · [Requisitos](#requisitos) · [Começo rápido](#começo-rápido) · [1. Configurar MCP](#1-configurar-mcp) · [2. Configurar contas](#2-configurar-contas) · [3. Configurar o perfil](#3-configurar-o-perfil) · [4. Configurar o ranking](#4-configurar-o-ranking) · [Uso diário](#uso-diário) · [Segurança e privacidade](#segurança-e-privacidade) · [Problemas comuns](#problemas-comuns) · [Glossário](#glossário) · [Mapa do repo](#mapa-do-repo) · [Créditos](#créditos-e-licença)
+
+## Funciona: um caso real
+
+Este repo saiu de uma busca de emprego de verdade, rodada com ele mesmo, e terminou em **proposta de emprego**. Números do tracker do autor (julho a dezembro de 2026; quase todos os envios em outubro e novembro, depois que o batalhão entrou), calculados com `scripts/funil.py`:
+
+| Etapa do funil | Resultado |
+|---|---|
+| Candidaturas enviadas | **273** |
+| Com algum retorno (teste, entrevista, contato ou rejeição) | **77 (28%)** |
+| Convites para a próxima etapa (teste, vídeo ou entrevista) | **35 (13%)** |
+| Proposta | **1: Analista de Sustentação N2** |
+
+Como saiu a proposta: o agente `batalhao-suporte-ptbr` achou a vaga numa página de carreiras na Gupy três dias depois de publicada, deu score 86, passou nos gates, anexou o CV campeão de suporte, pesquisou a pretensão salarial, preencheu o formulário e parou só nas perguntas que exigiam resposta humana. O candidato confirmou e enviou. O `/diario` pegou o convite para o bate-papo com o RH no Gmail e o alarme de convites manteve ele no topo da lista. Do envio à proposta: **11 dias**.
+
+O que aprendemos com o funil: a busca nunca foi o gargalo, o fim do funil é que era. 6 convites se perderam por falta de resposta a tempo, e é por isso que o `/diario` abre com os convites pendentes antes de qualquer candidatura nova. Seu resultado depende do seu perfil e do seu mercado, mas o volume com qualidade e o acompanhamento diário são o que este repo automatiza.
 
 ## O que você ganha
 
